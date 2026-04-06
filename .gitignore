@@ -1,0 +1,55 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Original SuperVINS source (we only include our modified version)
+SuperVINS-main/
+
+# Compiled files
+*.exe
+*.dll
+*.so
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# IDE files
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Log files
+*.log
+build.log
+
+# Temporary files
+*.tmp
+*.temp
+nul
+null
+
+# Python scripts used for fixes
+fix_*.py
+
+# Dependency directories (if any)
+node_modules/
+
+# Debug files
+*.dump
+*.dmp
